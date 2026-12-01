@@ -20,9 +20,15 @@ import { join } from 'node:path';
 // checking the rice" became "without ever tasting the rice". Tasting is
 // the concrete check a cook would actually do, so skipping it is a
 // sharper, more specific absurdity than the vaguer "checking" — and it
-// keeps the sentence shorter (267 characters).
+// keeps the sentence shorter (265 characters).
+//
+// Second revision, same session: "steamed rice with a plastic cup of
+// water" became "steamed rice measured in a plastic cup". The cup is
+// what the rice is measured in, not what the water comes in — the first
+// wording had the cup doing the wrong job. More exact, two characters
+// shorter, same flat voice.
 const TEXT =
-  'Rice cooker, 2026: an electric pot that steamed rice with a plastic cup of water, kept it warm for hours under a red light, and announced itself done with a single click, after which its owner lifted the lid, stirred once, and closed it without ever tasting the rice.';
+  'Rice cooker, 2026: an electric pot that steamed rice measured in a plastic cup, kept it warm for hours under a red light, and announced itself done with a single click, after which its owner lifted the lid, stirred once, and closed it without ever tasting the rice.';
 
 const length = [...TEXT].length;
 if (length === 0 || length > 280) {
